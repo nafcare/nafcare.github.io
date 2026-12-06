@@ -3,9 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ব্লগ | NAF Care Group Ltd</title>
-<meta name="description" content="NAF Care Group Ltd এর ব্লগ — সর্বশেষ লেখা, আপডেট ও তথ্য।">
+
+<title>ব্লগ — Naf Care Group | নাফ কেয়ার গ্রুপ</title>
+
+<meta name="description" content="নাফ কেয়ার গ্রুপের ব্লগে ইসলামী শরিয়াহ ভিত্তিক সঞ্চয় ও বিনিয়োগ, হালাল বিনিয়োগ, আর্থিক সচেতনতা, গ্রুপের কার্যক্রম ও সর্বশেষ তথ্যবহুল লেখা পড়ুন।">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Naf Care Group">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Naf Care Group | নাফ কেয়ার গ্রুপ">
+<meta property="og:title" content="ব্লগ — Naf Care Group | নাফ কেয়ার গ্রুপ">
+<meta property="og:description" content="নাফ কেয়ার গ্রুপের ব্লগে ইসলামী শরিয়াহ ভিত্তিক সঞ্চয় ও বিনিয়োগ, হালাল বিনিয়োগ, আর্থিক সচেতনতা, গ্রুপের কার্যক্রম ও সর্বশেষ তথ্যবহুল লেখা পড়ুন।">
+<meta property="og:image" content="https://nafcare.github.io/og-banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://nafcaregroup.dev.cv/blog/">
+<meta property="og:locale" content="bn_BD">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ব্লগ — Naf Care Group | নাফ কেয়ার গ্রুপ">
+<meta name="twitter:description" content="নাফ কেয়ার গ্রুপের ব্লগে ইসলামী শরিয়াহ ভিত্তিক সঞ্চয় ও বিনিয়োগ, হালাল বিনিয়োগ, আর্থিক সচেতনতা, গ্রুপের কার্যক্রম ও সর্বশেষ তথ্যবহুল লেখা পড়ুন।">
+<meta name="twitter:image" content="https://nafcare.github.io/og-banner.png">
+
+<link rel="icon" type="image/png" href="https://nafcare.github.io/nafcare.png">
+<link rel="apple-touch-icon" href="https://nafcare.github.io/nafcare.png">
+
+<link rel="canonical" href="https://nafcaregroup.dev.cv/blog/">
+
 <link rel="stylesheet" href="../css/style.css">
+
 <style>
   .blog-card {
     display: flex;
@@ -13,6 +42,7 @@
     padding: 0;
     overflow: hidden;
   }
+
   .blog-card .post-thumb {
     width: 100%;
     height: 190px;
@@ -20,12 +50,14 @@
     background: var(--cream-dark);
     display: block;
   }
+
   .blog-card .card-body {
     padding: 1.75rem;
     display: flex;
     flex-direction: column;
     flex-grow: 1;
   }
+
   .post-date {
     font-size: 0.72rem;
     color: var(--gold-dark);
@@ -34,6 +66,7 @@
     font-weight: 700;
     margin-bottom: 0.6rem;
   }
+
   .blog-card h3 {
     font-family: 'Noto Serif Bengali', serif;
     font-size: 1.1rem;
@@ -41,12 +74,14 @@
     margin-bottom: 0.6rem;
     line-height: 1.4;
   }
+
   .blog-card .excerpt {
     font-size: 0.86rem;
     color: var(--text-mid);
     flex-grow: 1;
     margin-bottom: 1.25rem;
   }
+
   .blog-card .read-more {
     align-self: flex-start;
     color: var(--green-light);
@@ -57,7 +92,10 @@
     align-items: center;
     gap: 0.35rem;
   }
-  .blog-card .read-more:hover { color: var(--gold); }
+
+  .blog-card .read-more:hover {
+    color: var(--gold);
+  }
 
   .status-msg {
     text-align: center;
@@ -66,7 +104,11 @@
     font-size: 0.95rem;
   }
 
-  .load-more-wrap { text-align: center; margin-top: 3rem; }
+  .load-more-wrap {
+    text-align: center;
+    margin-top: 3rem;
+  }
+
   #loadMore {
     display: none;
     padding: 0.85rem 2.2rem;
@@ -79,240 +121,746 @@
     cursor: pointer;
     transition: var(--transition);
   }
-  #loadMore:hover { background: var(--green); color: var(--white); }
-  #loadMore:disabled { opacity: 0.5; cursor: default; }
+
+  #loadMore:hover {
+    background: var(--green);
+    color: var(--white);
+  }
+
+  #loadMore:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
 </style>
 </head>
+
 <body>
 
+<!-- NAVBAR -->
 <nav class="navbar">
   <div class="nav-inner">
-    <a href="https://nafcare.github.io/index.html" class="nav-brand">
+
+    <a href="../index.html" class="nav-brand">
       <img src="https://nafcare.github.io/nafcare.png" alt="NAF Care Group Logo">
+
       <div class="nav-brand-text">
         <span>NAF Care Group</span>
         <span>Ltd.</span>
       </div>
     </a>
+
     <ul class="nav-links" id="navLinks">
-      <li><a href="https://nafcare.github.io/index.html">হোম</a></li>
-      <li><a href="https://nafcare.github.io/about/">আমাদের সম্পর্কে</a></li>
-      <li><a href="https://nafcare.github.io/members/">সদস্য</a></li>
-      <li><a href="https://nafcare.github.io/investment/">বিনিয়োগ</a></li>
-      <li><a href="https://nafcare.github.io/rules/">নিয়মাবলি</a></li>
-      <li><a href="https://nafcare.github.io/constitution/">সংবিধান</a></li>
-      <li><a href="https://nafcare.github.io/procedure/">কার্যপ্রণালী</a></li>
-      <li><a href="https://nafcare.github.io/notice/">নোটিশ</a></li>
-      <li><a href="https://nafcare.github.io/faq/">FAQ</a></li>
-      <li><a href="../blog/" class="active">ব্লগ</a></li>
-      <li><a href="blog/">ব্লগ</a></li>
-      <li><a href="https://nafcare.github.io/contact/" class="nav-contact-btn">যোগাযোগ</a></li>
+
+      <li>
+        <a href="../index.html">হোম</a>
+      </li>
+
+      <li>
+        <a href="../about/">আমাদের সম্পর্কে</a>
+      </li>
+
+      <li>
+        <a href="../profile/">পরিচিতি</a>
+      </li>
+
+      <li>
+        <a href="../members/">সদস্য</a>
+      </li>
+
+      <li>
+        <a href="../investment/">বিনিয়োগ</a>
+      </li>
+
+      <li>
+        <a href="../rules/">নিয়মাবলি</a>
+      </li>
+
+      <li>
+        <a href="../constitution/">সংবিধান</a>
+      </li>
+
+      <li>
+        <a href="../procedure/">কার্যপ্রণালী</a>
+      </li>
+
+      <li>
+        <a href="../notice/">নোটিশ</a>
+      </li>
+
+      <li>
+        <a href="../faq/">FAQ</a>
+      </li>
+
+      <li>
+        <a href="../blog/" class="active">ব্লগ</a>
+      </li>
+
+      <li>
+        <a href="../contact/" class="nav-contact-btn">যোগাযোগ</a>
+      </li>
+
     </ul>
+
     <button class="hamburger" id="hamburger" aria-label="Menu">
-      <span></span><span></span><span></span>
+      <span></span>
+      <span></span>
+      <span></span>
     </button>
+
   </div>
 </nav>
 
+
+<!-- PAGE HEADER -->
 <header class="page-header">
+
   <div class="breadcrumb">
-    <a href="https://nafcare.github.io/index.html">হোম</a><span>/</span><span>ব্লগ</span>
+    <a href="../index.html">হোম</a>
+    <span>/</span>
+    <span>ব্লগ</span>
   </div>
-  <span class="page-badge">✍️ সর্বশেষ লেখা</span>
-  <h1>আমাদের <span class="text-gold">ব্লগ</span></h1>
-  <p>NAF Care Group এর পক্ষ থেকে নিয়মিত আপডেট, অন্তর্দৃষ্টি ও তথ্যমূলক লেখা।</p>
+
+  <span class="page-badge">
+    ✍️ Naf Care Group-এর সর্বশেষ লেখা
+  </span>
+
+  <h1>
+    ব্লগ — <span class="text-gold">নাফ কেয়ার গ্রুপ</span>
+  </h1>
+
+  <p>
+    Naf Care Group-এর ইসলামী শরিয়াহ ভিত্তিক সঞ্চয় ও বিনিয়োগ,
+    হালাল বিনিয়োগ, আর্থিক সচেতনতা এবং গ্রুপের কার্যক্রম নিয়ে
+    নিয়মিত তথ্যবহুল লেখা ও আপডেট।
+  </p>
+
 </header>
 
+
+<!-- BLOG POSTS -->
 <section class="bg-cream">
+
   <div class="container">
-    <div id="status" class="status-msg">লেখা লোড হচ্ছে…</div>
-    <div class="cards-grid" id="posts"></div>
-    <div class="load-more-wrap">
-      <button id="loadMore">আরও লেখা দেখুন</button>
+
+    <div id="status" class="status-msg">
+      Naf Care Group-এর সর্বশেষ ব্লগ লেখা লোড হচ্ছে…
     </div>
+
+    <div class="cards-grid" id="posts"></div>
+
+    <div class="load-more-wrap">
+      <button id="loadMore">
+        আরও লেখা দেখুন
+      </button>
+    </div>
+
   </div>
+
 </section>
 
+
+<!-- FOOTER -->
 <footer>
+
   <div class="footer-inner">
+
     <div class="footer-top">
+
       <div class="footer-brand">
-        <img src="https://nafcare.github.io/nafcare.png" alt="NAF Care Group">
+
+        <img
+          src="https://nafcare.github.io/nafcare.png"
+          alt="NAF Care Group"
+        >
+
         <h3>NAF Care Group Ltd</h3>
-        <p>ইসলামী শরিয়াহ ভিত্তিক সঞ্চয় ও বিনিয়োগ গ্রুপ</p>
-        <p>প্রতিষ্ঠাকাল: ২০২৪</p>
+
+        <p>
+          ইসলামী শরিয়াহ ভিত্তিক সঞ্চয় ও বিনিয়োগ গ্রুপ
+        </p>
+
+        <p>
+          প্রতিষ্ঠাকাল: ২০২৪
+        </p>
+
       </div>
+
+
       <div class="footer-col">
+
         <h4>প্রধান পেজসমূহ</h4>
+
         <ul>
-          <li><a href="https://nafcare.github.io/index.html">হোম</a></li>
-          <li><a href="https://nafcare.github.io/about/">আমাদের সম্পর্কে</a></li>
-          <li><a href="https://nafcare.github.io/members/">সদস্য</a></li>
-          <li><a href="https://nafcare.github.io/investment/">বিনিয়োগ</a></li>
+
+          <li>
+            <a href="../index.html">হোম</a>
+          </li>
+
+          <li>
+            <a href="../about/">আমাদের সম্পর্কে</a>
+          </li>
+
+          <li>
+            <a href="../members/">সদস্য</a>
+          </li>
+
+          <li>
+            <a href="../investment/">বিনিয়োগ</a>
+          </li>
+
         </ul>
+
       </div>
+
+
       <div class="footer-col">
+
         <h4>তথ্য ও নীতি</h4>
+
         <ul>
-          <li><a href="https://nafcare.github.io/constitution/">সংবিধান</a></li>
-          <li><a href="https://nafcare.github.io/rules/">নিয়মাবলি</a></li>
-          <li><a href="https://nafcare.github.io/procedure/">কার্যপ্রণালী</a></li>
-          <li><a href="https://nafcare.github.io/faq/">FAQ</a></li>
+
+          <li>
+            <a href="../constitution/">সংবিধান</a>
+          </li>
+
+          <li>
+            <a href="../rules/">নিয়মাবলি</a>
+          </li>
+
+          <li>
+            <a href="../procedure/">কার্যপ্রণালী</a>
+          </li>
+
+          <li>
+            <a href="../faq/">FAQ</a>
+          </li>
+
         </ul>
+
       </div>
+
+
       <div class="footer-col">
+
         <h4>যোগাযোগ</h4>
+
         <ul>
-          <li><a href="https://nafcare.github.io/notice/">নোটিশ বোর্ড</a></li>
-          <li><a href="https://nafcare.github.io/contact/">যোগাযোগ করুন</a></li>
-          <li><a href="https://nafcaregroup.blogspot.com">ব্লগ</a></li>
-          <li><a href="mailto:nafcaregroup@gmail.com">ইমেইল</a></li>
+
+          <li>
+            <a href="../notice/">নোটিশ বোর্ড</a>
+          </li>
+
+          <li>
+            <a href="../contact/">যোগাযোগ করুন</a>
+          </li>
+
+          <li>
+            <a href="https://nafcaregroup.blogspot.com">
+              ব্লগ
+            </a>
+          </li>
+
+          <li>
+            <a href="mailto:nafcaregroup@gmail.com">
+              ইমেইল
+            </a>
+          </li>
+
         </ul>
+
       </div>
+
     </div>
+
+
     <div class="footer-bottom">
-      <p>© ২০২৪ NAF Care Group Ltd. সকল স্বত্ব সংরক্ষিত।</p>
-      <span class="halal-badge">☪️ শরিয়াহ কমপ্লায়েন্ট</span>
+
+      <p>
+        © ২০২৪ NAF Care Group Ltd. সকল স্বত্ব সংরক্ষিত।
+      </p>
+
+      <span class="halal-badge">
+        ☪️ শরিয়াহ কমপ্লায়েন্ট
+      </span>
+
     </div>
+
   </div>
+
 </footer>
 
+
 <script>
+
+  /* ================================
+     MOBILE MENU
+  ================================= */
+
   const hamburger = document.getElementById('hamburger');
   const navLinks = document.getElementById('navLinks');
-  hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
 
-  const BLOG_URL = "https://nafcaregroup.blogspot.com";
-  const MAX_RESULTS = 6;
-  let startIndex = 1;
-  let callbackCounter = 0;
-
-  const postsEl = document.getElementById('posts');
-  const statusEl = document.getElementById('status');
-  const loadMoreBtn = document.getElementById('loadMore');
-
-  function stripHtml(html){
-    const tmp = document.createElement('div');
-    tmp.innerHTML = html;
-    return (tmp.textContent || tmp.innerText || '').trim();
-  }
-
-  function getThumbnail(entry){
-    if (entry.media$thumbnail && entry.media$thumbnail.url) {
-      return entry.media$thumbnail.url.replace(/\/s\d+(-c)?\//, '/s400/');
-    }
-    const raw = entry.content ? entry.content.$t : (entry.summary ? entry.summary.$t : '');
-    const match = raw.match(/<img[^>]+src=["']([^"'>]+)["']/i);
-    return match ? match[1] : null;
-  }
-
-  function getPostLink(entry){
-    const alt = entry.link.find(l => l.rel === 'alternate');
-    return alt ? alt.href : '#';
-  }
-
-  function formatDate(published){
-    const d = new Date(published);
-    return d.toLocaleDateString('bn-BD', { year:'numeric', month:'long', day:'numeric' });
-  }
-
-  function renderPosts(entries){
-    entries.forEach(entry => {
-      const title = entry.title.$t;
-      const link = getPostLink(entry);
-      const published = formatDate(entry.published.$t);
-      const rawContent = entry.content ? entry.content.$t : (entry.summary ? entry.summary.$t : '');
-      const excerptText = stripHtml(rawContent).slice(0, 130).trim() + '…';
-      const thumb = getThumbnail(entry);
-
-      const card = document.createElement('a');
-      card.href = link;
-      card.target = '_blank';
-      card.rel = 'noopener';
-      card.style.textDecoration = 'none';
-      card.className = 'card blog-card';
-
-      card.innerHTML = `
-        ${thumb ? `<img class="post-thumb" src="${thumb}" alt="${title}" loading="lazy">` : ''}
-        <div class="card-body">
-          <div class="post-date">${published}</div>
-          <h3>${title}</h3>
-          <div class="excerpt">${excerptText}</div>
-          <span class="read-more">সম্পূর্ণ পড়ুন →</span>
-        </div>
-      `;
-      postsEl.appendChild(card);
-    });
-  }
-
-  // Blogger's JSON feed doesn't send CORS headers, so a plain fetch() fails
-  // cross-origin. JSONP (alt=json-in-script) via a dynamic <script> tag works instead.
-  function fetchPostsJSONP(start){
-    return new Promise((resolve, reject) => {
-      const cbName = 'bloggerCallback_' + (callbackCounter++);
-      const script = document.createElement('script');
-
-      window[cbName] = function(data){
-        resolve(data);
-        delete window[cbName];
-        script.remove();
-      };
-
-      script.onerror = () => {
-        reject(new Error('Failed to load feed script'));
-        delete window[cbName];
-        script.remove();
-      };
-
-      script.src = `${BLOG_URL}/feeds/posts/default?alt=json-in-script&max-results=${MAX_RESULTS}&start-index=${start}&callback=${cbName}`;
-      document.body.appendChild(script);
-    });
-  }
-
-  function loadInitial(){
-    fetchPostsJSONP(startIndex)
-      .then(data => {
-        statusEl.style.display = 'none';
-        const entries = (data.feed && data.feed.entry) || [];
-        if (entries.length === 0){
-          statusEl.style.display = 'block';
-          statusEl.textContent = 'এখনো কোনো পোস্ট নেই।';
-          return;
-        }
-        renderPosts(entries);
-        startIndex += MAX_RESULTS;
-        if (entries.length === MAX_RESULTS){
-          loadMoreBtn.style.display = 'inline-block';
-        }
-      })
-      .catch(err => {
-        statusEl.textContent = 'এই মুহূর্তে পোস্ট লোড করা যাচ্ছে না। পরে আবার চেষ্টা করুন।';
-        console.error(err);
-      });
-  }
-
-  loadMoreBtn.addEventListener('click', () => {
-    loadMoreBtn.disabled = true;
-    loadMoreBtn.textContent = 'লোড হচ্ছে…';
-    fetchPostsJSONP(startIndex)
-      .then(data => {
-        const entries = (data.feed && data.feed.entry) || [];
-        renderPosts(entries);
-        startIndex += MAX_RESULTS;
-        loadMoreBtn.disabled = false;
-        loadMoreBtn.textContent = 'আরও লেখা দেখুন';
-        if (entries.length < MAX_RESULTS){
-          loadMoreBtn.style.display = 'none';
-        }
-      })
-      .catch(err => {
-        loadMoreBtn.textContent = 'ব্যর্থ — আবার চেষ্টা করুন';
-        loadMoreBtn.disabled = false;
-        console.error(err);
-      });
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
   });
 
+
+  /* ================================
+     BLOGGER SETTINGS
+  ================================= */
+
+  const BLOG_URL = "https://nafcaregroup.blogspot.com";
+
+  /*
+     IMPORTANT:
+     Only posts having Blogger Label = "Blog"
+     will be loaded.
+  */
+
+  const BLOG_LABEL = "Blog";
+
+  const MAX_RESULTS = 6;
+
+  let startIndex = 1;
+
+  let callbackCounter = 0;
+
+
+  /* ================================
+     ELEMENTS
+  ================================= */
+
+  const postsEl = document.getElementById('posts');
+
+  const statusEl = document.getElementById('status');
+
+  const loadMoreBtn = document.getElementById('loadMore');
+
+
+  /* ================================
+     STRIP HTML
+  ================================= */
+
+  function stripHtml(html) {
+
+    const tmp = document.createElement('div');
+
+    tmp.innerHTML = html;
+
+    return (
+      tmp.textContent ||
+      tmp.innerText ||
+      ''
+    ).trim();
+
+  }
+
+
+  /* ================================
+     GET THUMBNAIL
+  ================================= */
+
+  function getThumbnail(entry) {
+
+    if (
+      entry.media$thumbnail &&
+      entry.media$thumbnail.url
+    ) {
+
+      return entry.media$thumbnail.url
+        .replace(
+          /\/s\d+(-c)?\//,
+          '/s400/'
+        );
+
+    }
+
+
+    const raw =
+      entry.content
+        ? entry.content.$t
+        : (
+            entry.summary
+              ? entry.summary.$t
+              : ''
+          );
+
+
+    const match =
+      raw.match(
+        /<img[^>]+src=["']([^"'>]+)["']/i
+      );
+
+
+    return match
+      ? match[1]
+      : null;
+
+  }
+
+
+  /* ================================
+     GET POST LINK
+  ================================= */
+
+  function getPostLink(entry) {
+
+    const alt =
+      entry.link.find(
+        l => l.rel === 'alternate'
+      );
+
+    return alt
+      ? alt.href
+      : '#';
+
+  }
+
+
+  /* ================================
+     FORMAT DATE
+  ================================= */
+
+  function formatDate(published) {
+
+    const d = new Date(published);
+
+    return d.toLocaleDateString(
+      'bn-BD',
+      {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+      }
+    );
+
+  }
+
+
+  /* ================================
+     RENDER POSTS
+  ================================= */
+
+  function renderPosts(entries) {
+
+    entries.forEach(entry => {
+
+      const title =
+        entry.title.$t;
+
+
+      const link =
+        getPostLink(entry);
+
+
+      const published =
+        formatDate(
+          entry.published.$t
+        );
+
+
+      const rawContent =
+        entry.content
+          ? entry.content.$t
+          : (
+              entry.summary
+                ? entry.summary.$t
+                : ''
+            );
+
+
+      const excerptText =
+        stripHtml(rawContent)
+          .slice(0, 130)
+          .trim() + '…';
+
+
+      const thumb =
+        getThumbnail(entry);
+
+
+      const card =
+        document.createElement('a');
+
+
+      card.href = link;
+
+      card.target = '_blank';
+
+      card.rel = 'noopener';
+
+      card.style.textDecoration = 'none';
+
+      card.className =
+        'card blog-card';
+
+
+      card.innerHTML = `
+
+        ${
+          thumb
+            ? `
+              <img
+                class="post-thumb"
+                src="${thumb}"
+                alt="${title} — Naf Care Group"
+                loading="lazy"
+              >
+            `
+            : ''
+        }
+
+        <div class="card-body">
+
+          <div class="post-date">
+            ${published}
+          </div>
+
+          <h3>
+            ${title}
+          </h3>
+
+          <div class="excerpt">
+            ${excerptText}
+          </div>
+
+          <span class="read-more">
+            সম্পূর্ণ পড়ুন →
+          </span>
+
+        </div>
+
+      `;
+
+
+      postsEl.appendChild(card);
+
+    });
+
+  }
+
+
+  /* ================================
+     BLOGGER JSONP
+  ================================= */
+
+  function fetchPostsJSONP(start) {
+
+    return new Promise(
+      (resolve, reject) => {
+
+        const cbName =
+          'bloggerCallback_' +
+          (callbackCounter++);
+
+
+        const script =
+          document.createElement('script');
+
+
+        window[cbName] =
+          function(data) {
+
+            resolve(data);
+
+            delete window[cbName];
+
+            script.remove();
+
+          };
+
+
+        script.onerror =
+          function() {
+
+            reject(
+              new Error(
+                'Failed to load feed script'
+              )
+            );
+
+            delete window[cbName];
+
+            script.remove();
+
+          };
+
+
+        /*
+          IMPORTANT:
+          Blogger Label Feed
+
+          Only "Blog" label posts
+          are requested here.
+        */
+
+        const labelPath =
+          encodeURIComponent(
+            BLOG_LABEL
+          );
+
+
+        script.src =
+          `${BLOG_URL}/feeds/posts/default/-/${labelPath}?alt=json-in-script&max-results=${MAX_RESULTS}&start-index=${start}&callback=${cbName}`;
+
+
+        document.body.appendChild(
+          script
+        );
+
+      }
+    );
+
+  }
+
+
+  /* ================================
+     LOAD INITIAL POSTS
+  ================================= */
+
+  function loadInitial() {
+
+    fetchPostsJSONP(startIndex)
+
+      .then(data => {
+
+        statusEl.style.display =
+          'none';
+
+
+        const entries =
+          (
+            data.feed &&
+            data.feed.entry
+          ) || [];
+
+
+        if (entries.length === 0) {
+
+          statusEl.style.display =
+            'block';
+
+
+          statusEl.textContent =
+            'এখনো কোনো ব্লগ পোস্ট নেই।';
+
+
+          return;
+
+        }
+
+
+        renderPosts(entries);
+
+
+        startIndex +=
+          MAX_RESULTS;
+
+
+        if (
+          entries.length ===
+          MAX_RESULTS
+        ) {
+
+          loadMoreBtn.style.display =
+            'inline-block';
+
+        }
+
+      })
+
+
+      .catch(err => {
+
+        statusEl.textContent =
+          'এই মুহূর্তে পোস্ট লোড করা যাচ্ছে না। পরে আবার চেষ্টা করুন।';
+
+
+        console.error(err);
+
+      });
+
+  }
+
+
+  /* ================================
+     LOAD MORE
+  ================================= */
+
+  loadMoreBtn.addEventListener(
+    'click',
+    () => {
+
+      loadMoreBtn.disabled =
+        true;
+
+
+      loadMoreBtn.textContent =
+        'লোড হচ্ছে…';
+
+
+      fetchPostsJSONP(startIndex)
+
+        .then(data => {
+
+          const entries =
+            (
+              data.feed &&
+              data.feed.entry
+            ) || [];
+
+
+          renderPosts(entries);
+
+
+          startIndex +=
+            MAX_RESULTS;
+
+
+          loadMoreBtn.disabled =
+            false;
+
+
+          loadMoreBtn.textContent =
+            'আরও লেখা দেখুন';
+
+
+          if (
+            entries.length <
+            MAX_RESULTS
+          ) {
+
+            loadMoreBtn.style.display =
+              'none';
+
+          }
+
+        })
+
+
+        .catch(err => {
+
+          loadMoreBtn.textContent =
+            'ব্যর্থ — আবার চেষ্টা করুন';
+
+
+          loadMoreBtn.disabled =
+            false;
+
+
+          console.error(err);
+
+        });
+
+    }
+  );
+
+
+  /* ================================
+     START
+  ================================= */
+
   loadInitial();
+
 </script>
 
 </body>
