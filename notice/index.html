@@ -4,30 +4,223 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>নোটিশ বোর্ড — NAF Care Group Ltd</title>
+  <title>নোটিশ বোর্ড — Naf Care Group | নাফ কেয়ার গ্রুপ</title>
 
-  <link rel="canonical" href="https://nafcare.github.io/notice/" />
-<meta name="description" content="NAF Care Group Ltd এর নোটিশ বোর্ড — সাম্প্রতিক ঘোষণা ও আপডেট।" />
+  <link rel="canonical" href="https://nafcaregroup.dev.cv/notice/" />
+  <meta name="description" content="নাফ কেয়ার গ্রুপের নোটিশ বোর্ডে সাম্প্রতিক ঘোষণা, সিদ্ধান্ত, গ্রুপের কার্যক্রম, বিনিয়োগ নীতি ও গুরুত্বপূর্ণ আপডেট দেখুন।" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Naf Care Group" />
 
-<!-- Open Graph -->
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="NAF Care Group Ltd" />
-<meta property="og:title" content="নোটিশ বোর্ড — NAF Care Group Ltd" />
-<meta property="og:description" content="NAF Care Group Ltd এর নোটিশ বোর্ড — সাম্প্রতিক ঘোষণা ও আপডেট।" />
-<meta property="og:image" content="https://nafcare.github.io/og-banner.png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:url" content="https://nafcare.github.io/notice/" />
-<meta property="og:locale" content="bn_BD" />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Naf Care Group | নাফ কেয়ার গ্রুপ" />
+  <meta property="og:title" content="নোটিশ বোর্ড — Naf Care Group | নাফ কেয়ার গ্রুপ" />
+  <meta property="og:description" content="নাফ কেয়ার গ্রুপের নোটিশ বোর্ডে সাম্প্রতিক ঘোষণা, সিদ্ধান্ত, গ্রুপের কার্যক্রম, বিনিয়োগ নীতি ও গুরুত্বপূর্ণ আপডেট দেখুন।" />
+  <meta property="og:image" content="https://nafcare.github.io/og-banner.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://nafcaregroup.dev.cv/notice/" />
+  <meta property="og:locale" content="bn_BD" />
 
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="নোটিশ বোর্ড — NAF Care Group Ltd" />
-<meta name="twitter:description" content="NAF Care Group Ltd এর নোটিশ বোর্ড — সাম্প্রতিক ঘোষণা ও আপডেট।" />
-<meta name="twitter:image" content="https://nafcare.github.io/og-banner.png" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="নোটিশ বোর্ড — Naf Care Group | নাফ কেয়ার গ্রুপ" />
+  <meta name="twitter:description" content="নাফ কেয়ার গ্রুপের নোটিশ বোর্ডে সাম্প্রতিক ঘোষণা, সিদ্ধান্ত, গ্রুপের কার্যক্রম, বিনিয়োগ নীতি ও গুরুত্বপূর্ণ আপডেট দেখুন।" />
+  <meta name="twitter:image" content="https://nafcare.github.io/og-banner.png" />
   
   <link rel="stylesheet" href="../css/style.css" />
-  <link rel="icon" href="https://nafcare.github.io/nafcare.png" />
+ <link rel="icon" type="image/png" href="https://nafcare.github.io/nafcare.png" />
+    <link rel="apple-touch-icon" href="https://nafcare.github.io/nafcare.png" />
+
+<style>
+  /* =========================================================
+     BLOGGER NOTICE CARDS
+     ========================================================= */
+
+  #bloggerNoticeList {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #bloggerNoticeList .blogger-notice-card {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 1.5rem;
+    align-items: center;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 1.4rem;
+
+    border-left: 3px solid var(--gold);
+    box-shadow: var(--shadow);
+
+    margin-bottom: 1rem;
+
+    color: inherit;
+    text-decoration: none !important;
+
+    transition: var(--transition);
+  }
+
+  #bloggerNoticeList .blogger-notice-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    text-decoration: none !important;
+  }
+
+  /* Remove browser/link underlines from EVERY child */
+  #bloggerNoticeList .blogger-notice-card,
+  #bloggerNoticeList .blogger-notice-card *,
+  #bloggerNoticeList .blogger-notice-card:hover *,
+  #bloggerNoticeList .blogger-notice-card:visited * {
+    text-decoration: none !important;
+  }
+
+  /* Date box */
+  #bloggerNoticeList .blogger-notice-card .notice-date {
+    width: 80px;
+    min-height: 82px;
+
+    background: var(--cream);
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 0.55rem 0.4rem;
+
+    box-sizing: border-box;
+  }
+
+  #bloggerNoticeList .blogger-notice-card .notice-date .day {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--dark);
+  }
+
+  #bloggerNoticeList .blogger-notice-card .notice-date .month {
+    display: block;
+    font-size: 0.78rem;
+    line-height: 1.2;
+    color: var(--text-mid);
+    margin-top: 0.12rem;
+  }
+
+  #bloggerNoticeList .blogger-notice-card .notice-date .year {
+    display: block;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--dark);
+    margin-top: 0.12rem;
+  }
+
+  /* Title + excerpt */
+  #bloggerNoticeList .blogger-notice-card .notice-content {
+    min-width: 0;
+  }
+
+  #bloggerNoticeList .blogger-notice-card .notice-content h3 {
+    font-family: 'Noto Serif Bengali', serif;
+    color: var(--dark);
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin: 0 0 0.55rem;
+  }
+
+  #bloggerNoticeList .blogger-notice-card .notice-content p {
+    color: var(--text-mid);
+    font-size: 0.88rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  /* Loading / empty / error message */
+  #bloggerNoticeStatus {
+    text-align: center;
+    color: var(--text-mid);
+    padding: 2rem 1rem;
+  }
+
+  /* Load more */
+  .notice-load-more-wrap {
+    text-align: center;
+    margin: 1.75rem 0 2.5rem;
+  }
+
+  #noticeLoadMore {
+    display: none;
+
+    padding: 0.8rem 1.8rem;
+
+    background: transparent;
+    border: 1.5px solid var(--green);
+    color: var(--green-mid);
+
+    border-radius: 50px;
+
+    font-family: 'Noto Serif Bengali', serif;
+    font-size: 0.95rem;
+
+    cursor: pointer;
+    transition: var(--transition);
+  }
+
+  #noticeLoadMore:hover {
+    background: var(--green);
+    color: var(--white);
+  }
+
+  #noticeLoadMore:disabled {
+    opacity: 0.55;
+    cursor: default;
+  }
+
+  /* Mobile */
+  @media (max-width: 600px) {
+
+    #bloggerNoticeList .blogger-notice-card {
+      grid-template-columns: 76px 1fr;
+      gap: 1rem;
+      padding: 1rem;
+    }
+
+    #bloggerNoticeList .blogger-notice-card .notice-date {
+      width: 68px;
+      min-height: 78px;
+    }
+
+    #bloggerNoticeList .blogger-notice-card .notice-date .day {
+      font-size: 1.05rem;
+    }
+
+    #bloggerNoticeList .blogger-notice-card .notice-date .month {
+      font-size: 0.72rem;
+    }
+
+    #bloggerNoticeList .blogger-notice-card .notice-date .year {
+      font-size: 0.9rem;
+    }
+
+    #bloggerNoticeList .blogger-notice-card .notice-content h3 {
+      font-size: 0.98rem;
+    }
+
+    #bloggerNoticeList .blogger-notice-card .notice-content p {
+      font-size: 0.82rem;
+    }
+  }
+</style>
+
 </head>
 <body>
 <nav class="navbar">
@@ -40,14 +233,15 @@
     <ul class="nav-links">
       <li><a href="../">হোম</a></li>
       <li><a href="../about/">আমাদের সম্পর্কে</a></li>
+      <li><a href="../profile/">পরিচিতি</a></li>
       <li><a href="../members/">সদস্য</a></li>
       <li><a href="../investment/">বিনিয়োগ</a></li>
       <li><a href="../rules/">নিয়মাবলি</a></li>
       <li><a href="../constitution/">সংবিধান</a></li>
       <li><a href="../procedure/">কার্যপ্রণালী</a></li>
-      <li><a href="../notice/">নোটিশ</a></li>
+      <li><a href="../notice/" class="active">নোটিশ</a></li>
       <li><a href="../faq/">FAQ</a></li>
-      <li><a href="blog/">ব্লগ</a></li>
+      <li><a href="../blog/">ব্লগ</a></li>
       <li><a href="../contact/" class="nav-contact-btn">যোগাযোগ</a></li>
     </ul>
   </div>
@@ -55,18 +249,39 @@
 
 <div class="page-header">
   <div class="breadcrumb"><a href="../">হোম</a> <span>/</span> নোটিশ বোর্ড</div>
-  <div class="page-badge">📋 আপডেট</div>
-  <h1>নোটিশ বোর্ড</h1>
-  <p>গ্রুপের সাম্প্রতিক সিদ্ধান্ত ও ঘোষণা</p>
+  <div class="page-badge">📋 Naf Care Group-এর আপডেট</div>
+  <h1>নোটিশ বোর্ড — নাফ কেয়ার গ্রুপ</h1>
+  <p>Naf Care Group-এর সাম্প্রতিক ঘোষণা, সিদ্ধান্ত, কার্যক্রম ও গুরুত্বপূর্ণ আপডেট।</p>
 </div>
 
 <section class="bg-cream">
   <div class="container">
     <div class="fade-in mb-3">
-      <span class="section-label">সর্বশেষ আপডেট</span>
-      <h2 class="section-title">সাম্প্রতিক ঘোষণাসমূহ</h2>
+      <span class="section-label">Naf Care Group-এর সর্বশেষ আপডেট</span>
+      <h2 class="section-title">সাম্প্রতিক ঘোষণা ও সিদ্ধান্ত</h2>
     </div>
 
+    <!-- =====================================================
+         BLOGGER NOTICE POSTS
+         Only posts with Label = "Notice"
+         ===================================================== -->
+
+    <div id="bloggerNoticeStatus">
+      সর্বশেষ নোটিশ লোড হচ্ছে…
+    </div>
+
+    <div id="bloggerNoticeList"></div>
+
+    <div class="notice-load-more-wrap">
+      <button id="noticeLoadMore" type="button">
+        আরও নোটিশ দেখুন
+      </button>
+    </div>
+
+    <!-- Divider between Blogger notices and old/static notices -->
+    <div class="divider"></div>
+
+    <!-- Existing static notices -->
     <div class="notice-list">
       <div class="notice-item fade-in">
         <div class="notice-date">
@@ -74,7 +289,7 @@
           <span class="year">২০২৫</span>
         </div>
         <div class="notice-content">
-          <h3>🌟 গ্রুপ আনুষ্ঠানিকভাবে চালু</h3>
+          <h3>🌟 Naf Care Group আনুষ্ঠানিকভাবে চালু</h3>
           <p>NAF Care Group Ltd আনুষ্ঠানিকভাবে তার কার্যক্রম শুরু করেছে। তিন প্রতিষ্ঠাতা সদস্য মিলে প্রথম বৈঠক সম্পন্ন হয়েছে। আলোচনায় গ্রুপের লক্ষ্য, চাঁদার পরিমাণ ও ভবিষ্যৎ পরিকল্পনা নির্ধারণ করা হয়েছে।</p>
         </div>
       </div>
@@ -85,7 +300,7 @@
           <span class="year">২০২৪</span>
         </div>
         <div class="notice-content">
-          <h3>📋 নিয়মাবলী চূড়ান্ত</h3>
+          <h3>📋 Naf Care Group-এর নিয়মাবলী চূড়ান্ত</h3>
           <p>গ্রুপের মূল নিয়মাবলী ও বিনিয়োগ নীতি সকল সদস্যের সম্মতিতে চূড়ান্ত করা হয়েছে। ইসলামী শরিয়াহর মুশারাকা পদ্ধতিতে গ্রুপ পরিচালনার বিষয়ে সকলে একমত হয়েছেন।</p>
         </div>
       </div>
@@ -96,7 +311,7 @@
           <span class="year">২০২৪</span>
         </div>
         <div class="notice-content">
-          <h3>🌐 ওয়েবসাইট লঞ্চ</h3>
+          <h3>🌐 Naf Care Group-এর ওয়েবসাইট লঞ্চ</h3>
           <p>গ্রুপের অফিশিয়াল ওয়েবসাইট চালু করা হয়েছে। সকল তথ্য এখন এখানে পাওয়া যাবে। সদস্যদের কাছে ওয়েবসাইটের লিঙ্ক শেয়ার করা হয়েছে।</p>
         </div>
       </div>
@@ -107,7 +322,7 @@
           <span class="year">২০২৪</span>
         </div>
         <div class="notice-content">
-          <h3>🤝 প্রতিষ্ঠাতা সদস্যদের প্রথম বৈঠক</h3>
+          <h3>🤝 Naf Care Group-এর প্রতিষ্ঠাতা সদস্যদের প্রথম বৈঠক</h3>
           <p>তিনজন প্রতিষ্ঠাতা সদস্যের মধ্যে প্রথম আনুষ্ঠানিক বৈঠক অনুষ্ঠিত হয়েছে। গ্রুপের নামকরণ ও মূলনীতি নির্ধারণ করা হয়েছে।</p>
         </div>
       </div>
@@ -118,7 +333,7 @@
           <span class="year">২০২৪</span>
         </div>
         <div class="notice-content">
-          <h3>💡 গ্রুপ প্রতিষ্ঠার উদ্যোগ</h3>
+          <h3>💡 Naf Care Group প্রতিষ্ঠার উদ্যোগ</h3>
           <p>ইসলামী শরিয়াহ ভিত্তিক একটি সঞ্চয় ও বিনিয়োগ গ্রুপ প্রতিষ্ঠার পরিকল্পনা শুরু হয়েছে। তিনজন বিশ্বস্ত বন্ধু মিলে এই উদ্যোগ নেওয়ার সিদ্ধান্ত নিয়েছেন।</p>
         </div>
       </div>
@@ -127,8 +342,8 @@
     <div class="divider"></div>
 
     <div class="fade-in" style="background: var(--white); border-radius: var(--radius); padding: 2rem; border: 1px solid rgba(201,168,76,0.15); box-shadow: var(--shadow);">
-      <h3 style="font-family: 'Noto Serif Bengali', serif; color: var(--dark); margin-bottom: 1rem; font-size: 1.2rem;">📊 তহবিলের লাইভ আপডেট</h3>
-      <p style="font-size: 0.88rem; color: var(--text-mid); margin-bottom: 1.5rem;">সকল সদস্যের জমার সর্বশেষ তথ্য দেখতে Google Sheets ভিজিট করুন।</p>
+      <h3 style="font-family: 'Noto Serif Bengali', serif; color: var(--dark); margin-bottom: 1rem; font-size: 1.2rem;">📊 Naf Care Group-এর তহবিলের লাইভ আপডেট</h3>
+      <p style="font-size: 0.88rem; color: var(--text-mid); margin-bottom: 1.5rem;">সকল সদস্যের জমা ও তহবিলের সর্বশেষ তথ্য দেখতে Google Sheets ভিজিট করুন।
       <a href="https://docs.google.com/spreadsheets/d/16-Xz1LpS_CXWB3LGM-rXt3yiyfjl3ief3L2V2D6Mdtk/edit?usp=drivesdk" target="_blank" class="btn-primary">
         📈 Google Sheets-এ লাইভ হিসাব দেখুন →
       </a>
@@ -147,6 +362,464 @@
     <div class="footer-bottom"><p>© ২০২৪ NAF Care Group Ltd. সকল স্বত্ব সংরক্ষিত।</p><div class="halal-badge">☪️ শরিয়াহ কমপ্লায়েন্ট</div></div>
   </div>
 </footer>
+
+<script>
+  /* =========================================================
+     BLOGGER NOTICE FEED
+     ========================================================= */
+
+  const NOTICE_BLOG_URL = "https://nafcaregroup.blogspot.com";
+  const NOTICE_LABEL = "Notice";
+
+  // Number of Blogger Notice posts per batch.
+  const NOTICE_MAX_RESULTS = 6;
+
+  let noticeStartIndex = 1;
+  let noticeCallbackCounter = 0;
+
+  const bloggerNoticeStatus =
+    document.getElementById("bloggerNoticeStatus");
+
+  const bloggerNoticeList =
+    document.getElementById("bloggerNoticeList");
+
+  const noticeLoadMore =
+    document.getElementById("noticeLoadMore");
+
+
+  /* =========================================================
+     HELPERS
+     ========================================================= */
+
+  function noticeStripHtml(html) {
+
+    const temp = document.createElement("div");
+
+    temp.innerHTML = html || "";
+
+    return (
+      temp.textContent ||
+      temp.innerText ||
+      ""
+    ).trim();
+  }
+
+
+  function noticeEscapeHtml(value) {
+
+    return String(value || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#039;");
+  }
+
+
+  function noticeGetPostLink(entry) {
+
+    const links = entry.link || [];
+
+    const alternate =
+      links.find(
+        link => link.rel === "alternate"
+      );
+
+    return alternate
+      ? alternate.href
+      : "#";
+  }
+
+
+  function noticeGetExcerpt(entry) {
+
+    const raw =
+      entry.content
+        ? entry.content.$t
+        : (
+            entry.summary
+              ? entry.summary.$t
+              : ""
+          );
+
+    const text =
+      noticeStripHtml(raw)
+        .replace(/\s+/g, " ")
+        .trim();
+
+    if (!text) {
+      return "";
+    }
+
+    // Keep the text short like the existing notice cards.
+    return text.length > 220
+      ? text.slice(0, 220).trim() + "…"
+      : text;
+  }
+
+
+  function noticeGetDateParts(published) {
+
+    const date = new Date(published);
+
+    if (Number.isNaN(date.getTime())) {
+
+      return {
+        day: "",
+        month: "",
+        year: ""
+      };
+
+    }
+
+    return {
+
+      day: date.toLocaleDateString(
+        "bn-BD",
+        { day: "numeric" }
+      ),
+
+      month: date.toLocaleDateString(
+        "bn-BD",
+        { month: "long" }
+      ),
+
+      year: date.toLocaleDateString(
+        "bn-BD",
+        { year: "numeric" }
+      )
+
+    };
+  }
+
+
+  /* =========================================================
+     RENDER BLOGGER NOTICES
+     ========================================================= */
+
+  function renderBloggerNoticePosts(entries) {
+
+    entries.forEach(entry => {
+
+      const title =
+        entry.title &&
+        entry.title.$t
+          ? entry.title.$t
+          : "নোটিশ";
+
+
+      const link =
+        noticeGetPostLink(entry);
+
+
+      const published =
+        entry.published &&
+        entry.published.$t
+          ? entry.published.$t
+          : "";
+
+
+      const excerpt =
+        noticeGetExcerpt(entry);
+
+
+      const date =
+        noticeGetDateParts(published);
+
+
+      /*
+        The entire card is an anchor, so clicking anywhere
+        opens the original Blogger post.
+      */
+      const card =
+        document.createElement("a");
+
+
+      card.className =
+        "blogger-notice-card";
+
+
+      card.href =
+        link;
+
+
+      card.target =
+        "_blank";
+
+
+      card.rel =
+        "noopener noreferrer";
+
+
+      card.style.textDecoration =
+        "none";
+
+
+      card.innerHTML = `
+
+        <div class="notice-date">
+
+          <span class="day">
+            ${noticeEscapeHtml(date.day)}
+          </span>
+
+          <span class="month">
+            ${noticeEscapeHtml(date.month)}
+          </span>
+
+          <span class="year">
+            ${noticeEscapeHtml(date.year)}
+          </span>
+
+        </div>
+
+
+        <div class="notice-content">
+
+          <h3>
+            ${noticeEscapeHtml(title)}
+          </h3>
+
+          <p>
+            ${noticeEscapeHtml(excerpt)}
+          </p>
+
+        </div>
+
+      `;
+
+
+      bloggerNoticeList.appendChild(card);
+
+    });
+
+  }
+
+
+  /* =========================================================
+     BLOGGER JSONP
+     Same pattern as the working Blog page.
+     ========================================================= */
+
+  function fetchNoticeJSONP(start) {
+
+    return new Promise(
+      (resolve, reject) => {
+
+        const callbackName =
+          "nafCareNoticeCallback_" +
+          (noticeCallbackCounter++);
+
+
+        const script =
+          document.createElement("script");
+
+
+        window[callbackName] =
+          function(data) {
+
+            resolve(data);
+
+            delete window[callbackName];
+
+            script.remove();
+
+          };
+
+
+        script.onerror =
+          function() {
+
+            reject(
+              new Error(
+                "Failed to load Blogger Notice feed."
+              )
+            );
+
+            delete window[callbackName];
+
+            script.remove();
+
+          };
+
+
+        const labelPath =
+          encodeURIComponent(
+            NOTICE_LABEL
+          );
+
+
+        /*
+          IMPORTANT:
+          This is the Blogger Label feed:
+
+          /feeds/posts/default/-/Notice
+
+          Only Notice-labelled posts are requested.
+        */
+        script.src =
+          `${NOTICE_BLOG_URL}/feeds/posts/default/-/${labelPath}` +
+          `?alt=json-in-script` +
+          `&max-results=${NOTICE_MAX_RESULTS}` +
+          `&start-index=${start}` +
+          `&callback=${callbackName}`;
+
+
+        document.body.appendChild(script);
+
+      }
+    );
+
+  }
+
+
+  /* =========================================================
+     LOAD NOTICE BATCH
+     ========================================================= */
+
+  function loadBloggerNotices() {
+
+    noticeLoadMore.disabled =
+      true;
+
+    noticeLoadMore.textContent =
+      "লোড হচ্ছে…";
+
+
+    fetchNoticeJSONP(
+      noticeStartIndex
+    )
+
+      .then(data => {
+
+        const entries =
+          (
+            data.feed &&
+            data.feed.entry
+          ) || [];
+
+
+        /*
+          No posts.
+        */
+        if (
+          entries.length === 0
+        ) {
+
+          if (
+            noticeStartIndex === 1
+          ) {
+
+            bloggerNoticeStatus.textContent =
+              "এখনো কোনো Notice প্রকাশিত হয়নি.";
+
+          }
+
+
+          noticeLoadMore.style.display =
+            "none";
+
+
+          return;
+
+        }
+
+
+        /*
+          Hide loading text once the
+          first batch arrives.
+        */
+        bloggerNoticeStatus.style.display =
+          "none";
+
+
+        renderBloggerNoticePosts(
+          entries
+        );
+
+
+        /*
+          Move to the next Blogger
+          result index.
+        */
+        noticeStartIndex +=
+          entries.length;
+
+
+        /*
+          Exactly 6 means there may
+          be another batch.
+        */
+        if (
+          entries.length ===
+          NOTICE_MAX_RESULTS
+        ) {
+
+          noticeLoadMore.style.display =
+            "inline-block";
+
+          noticeLoadMore.disabled =
+            false;
+
+          noticeLoadMore.textContent =
+            "আরও নোটিশ দেখুন";
+
+        } else {
+
+          /*
+            Fewer than 6 means this
+            was the final batch.
+          */
+          noticeLoadMore.style.display =
+            "none";
+
+        }
+
+      })
+
+
+      .catch(error => {
+
+        console.error(
+          "Blogger Notice feed error:",
+          error
+        );
+
+
+        bloggerNoticeStatus.style.display =
+          "block";
+
+
+        bloggerNoticeStatus.textContent =
+          "এই মুহূর্তে নোটিশ লোড করা যাচ্ছে না। পরে আবার চেষ্টা করুন।";
+
+
+        noticeLoadMore.style.display =
+          "none";
+
+      });
+
+  }
+
+
+  /* =========================================================
+     LOAD MORE BUTTON
+     ========================================================= */
+
+  noticeLoadMore.addEventListener(
+    "click",
+    loadBloggerNotices
+  );
+
+
+  /* =========================================================
+     INITIAL LOAD
+     ========================================================= */
+
+  loadBloggerNotices();
+
+</script>
+
 <script src="../js/main.js"></script>
 </body>
 </html>
