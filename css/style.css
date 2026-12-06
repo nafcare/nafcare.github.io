@@ -949,3 +949,171 @@ footer {
   background: linear-gradient(90deg, transparent, rgba(201,168,76,0.3), transparent);
   margin: 3rem 0;
 }
+
+/* ═══════════════════════════════════════════════════════════════
+   HOMEPAGE NOTICE TICKER
+   Sits directly below the fixed navbar, uses the Hero background,
+   and does not participate in the Hero flex layout.
+   ═══════════════════════════════════════════════════════════════ */
+
+.hero {
+  position: relative;
+}
+
+#nafNoticeBar {
+  position: absolute;
+  top: 70px; /* exact navbar height */
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 54px;
+  min-height: 54px;
+  max-height: 54px;
+  margin: 0;
+  padding: 0;
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  background: transparent;
+  border-bottom: 1px solid rgba(201,168,76,0.14);
+  z-index: 1001;
+  overflow: hidden;
+  box-sizing: border-box;
+  pointer-events: auto;
+}
+
+#nafNoticeBar .nafNoticeInner {
+  width: min(1200px, calc(100% - 3rem));
+  height: 54px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-sizing: border-box;
+}
+
+#nafNoticeBar .nafNoticeLabel {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 14px;
+  border: 1px solid rgba(201,168,76,0.48);
+  border-radius: 50px;
+  background: rgba(13,31,21,0.24);
+  color: var(--gold);
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+#nafNoticeBar .nafNoticeViewport {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 38px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+#nafNoticeBar #nafNoticeTrack {
+  width: 100%;
+  min-width: 0;
+}
+
+#nafNoticeBar .nafNoticeRow {
+  display: none;
+  width: 100%;
+  height: 38px;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255,255,255,0.92);
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 500;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#nafNoticeBar .nafNoticeRow.active {
+  display: flex;
+  animation: nafNoticeFade 0.35s ease both;
+}
+
+#nafNoticeBar .nafNoticeTitle {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#nafNoticeBar .nafNoticeDate {
+  flex: 0 0 auto;
+  color: rgba(201,168,76,0.78);
+  font-size: 0.74rem;
+}
+
+#nafNoticeBar .nafNoticeAll {
+  flex: 0 0 auto;
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 0.80rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+#nafNoticeBar .nafNoticeAll:hover {
+  color: var(--gold-light);
+}
+
+@keyframes nafNoticeFade {
+  from { opacity: 0; transform: translateY(5px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 700px) {
+  #nafNoticeBar {
+    top: 70px;
+    height: 50px;
+    min-height: 50px;
+    max-height: 50px;
+  }
+
+  #nafNoticeBar .nafNoticeInner {
+    width: calc(100% - 3rem);
+    height: 50px;
+  }
+
+  #nafNoticeBar .nafNoticeRow {
+    font-size: 0.80rem;
+  }
+
+  #nafNoticeBar .nafNoticeDate {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  #nafNoticeBar .nafNoticeInner {
+    width: calc(100% - 2rem);
+    gap: 8px;
+  }
+
+  #nafNoticeBar .nafNoticeLabel {
+    height: 30px;
+    padding: 0 9px;
+    font-size: 0.74rem;
+  }
+
+  #nafNoticeBar .nafNoticeRow {
+    font-size: 0.74rem;
+  }
+
+  #nafNoticeBar .nafNoticeAll {
+    font-size: 0.70rem;
+  }
+}
