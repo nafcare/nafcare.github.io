@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>অ্যাপ ডাউনলোড — Naf Care Group | নাফ কেয়ার গ্রুপ</title>
+  <meta name="description" content="Naf Care Group-এর অফিসিয়াল Android অ্যাপ ডাউনলোড করুন।" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://nafcare.github.io/app/" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="icon" type="image/png" href="https://nafcare.github.io/nafcare.png" />
+  <link rel="apple-touch-icon" href="https://nafcare.github.io/nafcare.png" />
+  <style>
+    .app-hero {
+      min-height: 420px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(135deg, var(--dark) 0%, var(--dark-mid) 55%, #0a2a18 100%);
+      padding: 8rem 1.5rem 4rem;
+    }
+    .app-hero-inner { max-width: 760px; }
+    .app-icon {
+      width: 112px;
+      height: 112px;
+      border-radius: 26px;
+      border: 3px solid rgba(201,168,76,.55);
+      box-shadow: 0 18px 45px rgba(0,0,0,.28);
+      object-fit: cover;
+      margin-bottom: 1.25rem;
+    }
+    .app-hero h1 {
+      color: var(--white);
+      font-family: 'Noto Serif Bengali', serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.2;
+      margin-bottom: .75rem;
+    }
+    .app-hero h1 span { color: var(--gold); }
+    .app-hero p {
+      color: rgba(255,255,255,.72);
+      max-width: 620px;
+      margin: 0 auto 1.75rem;
+    }
+    .download-button {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      background: var(--gold);
+      color: var(--dark);
+      padding: .9rem 1.8rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+    .download-button:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-gold);
+    }
+    .app-details {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin: 2.5rem auto;
+      max-width: 900px;
+    }
+    .app-detail {
+      background: var(--white);
+      border: 1px solid rgba(201,168,76,.15);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      text-align: center;
+    }
+    .app-detail .detail-icon { display: block; font-size: 1.8rem; margin-bottom: .5rem; }
+    .app-detail h3 { color: var(--dark); font-size: 1rem; margin-bottom: .35rem; }
+    .app-detail p { color: var(--text-mid); font-size: .82rem; }
+    .install-box {
+      max-width: 900px;
+      margin: 0 auto 3.5rem;
+      background: var(--white);
+      border: 1px solid rgba(201,168,76,.15);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 2rem;
+    }
+    .install-box h2 { color: var(--dark); font-size: 1.35rem; margin-bottom: 1rem; }
+    .install-box ol { margin-left: 1.25rem; color: var(--text-mid); }
+    .install-box li { margin-bottom: .45rem; font-size: .88rem; }
+    @media (max-width: 700px) {
+      .app-details { grid-template-columns: 1fr; }
+      .app-hero { min-height: 390px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="../" class="nav-brand">
+        <img src="https://nafcare.github.io/nafcare.png" alt="NAF Care Group Logo" />
+        <div class="nav-brand-text"><span>NAF Care Group</span><span>Ltd</span></div>
+      </a>
+      <button class="hamburger" aria-label="মেনু"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="../">হোম</a></li>
+        <li><a href="../about/">আমাদের সম্পর্কে</a></li>
+        <li><a href="../profile/">পরিচিতি</a></li>
+        <li><a href="../members/">সদস্য</a></li>
+        <li><a href="../investment/">বিনিয়োগ</a></li>
+        <li><a href="../rules/">নিয়মাবলি</a></li>
+        <li><a href="../constitution/">সংবিধান</a></li>
+        <li><a href="../procedure/">কার্যপ্রণালী</a></li>
+        <li><a href="../notice/">নোটিশ</a></li>
+        <li><a href="../faq/">FAQ</a></li>
+        <li><a href="../blog/">ব্লগ</a></li>
+        <li><a href="../contact/" class="nav-contact-btn">যোগাযোগ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="app-hero">
+    <div class="app-hero-inner">
+      <img class="app-icon" src="../nafcare.png" alt="NAF Care Group অ্যাপ আইকন" />
+      <div class="hero-badge">📱 Android অ্যাপ</div>
+      <h1>NAF Care Group <span>অ্যাপ</span></h1>
+      <p>গ্রুপের তথ্য ও কার্যক্রম সহজে দেখতে অফিসিয়াল Android অ্যাপটি ডাউনলোড করুন।</p>
+      <a class="download-button" href="../NAFCareGroup.apk" download>
+        <span>⬇</span>
+        <span>APK ডাউনলোড করুন</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="bg-cream">
+    <section class="container">
+      <div class="app-details">
+        <div class="app-detail">
+          <span class="detail-icon">📲</span>
+          <h3>সহজ ব্যবহার</h3>
+          <p>মোবাইল থেকে দ্রুত ও সহজে অ্যাক্সেস করুন।</p>
+        </div>
+        <div class="app-detail">
+          <span class="detail-icon">🔒</span>
+          <h3>অফিসিয়াল APK</h3>
+          <p>এটি সরাসরি NAF Care Group-এর অফিসিয়াল অ্যাপ।</p>
+        </div>
+        <div class="app-detail">
+          <span class="detail-icon">🤝</span>
+          <h3>বিশ্বস্ত তথ্য</h3>
+          <p>গ্রুপের মূল কার্যক্রম ও তথ্য এক জায়গায়।</p>
+        </div>
+      </div>
+
+      <div class="install-box">
+        <h2>Android-এ কিভাবে ইনস্টল করবেন</h2>
+        <ol>
+          <li>উপরের “APK ডাউনলোড করুন” বাটনে ট্যাপ করুন।</li>
+          <li>ডাউনলোড শেষে APK ফাইলটি খুলুন।</li>
+          <li>প্রয়োজনে “Unknown Sources” বা “অজানা উৎস” থেকে ইনস্টল করার অনুমতি দিন।</li>
+          <li>Install বাটনে ট্যাপ করে অ্যাপটি চালু করুন।</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand"><img src="https://nafcare.github.io/nafcare.png" alt="NAF Care Group" /><h3>NAF Care Group Ltd</h3><p>ইসলামী শরিয়াহ ভিত্তিক সঞ্চয় ও বিনিয়োগ গ্রুপ</p></div>
+        <div class="footer-col"><h4>প্রধান পেজসমূহ</h4><ul><li><a href="../">হোম</a></li><li><a href="../about/">আমাদের সম্পর্কে</a></li><li><a href="../members/">সদস্য</a></li><li><a href="../investment/">বিনিয়োগ</a></li></ul></div>
+        <div class="footer-col"><h4>তথ্য ও নীতি</h4><ul><li><a href="../constitution/">সংবিধান</a></li><li><a href="../rules/">নিয়মাবলি</a></li><li><a href="../procedure/">কার্যপ্রণালী</a></li><li><a href="../faq/">FAQ</a></li></ul></div>
+        <div class="footer-col"><h4>যোগাযোগ</h4><ul><li><a href="../notice/">নোটিশ বোর্ড</a></li><li><a href="../contact/">যোগাযোগ করুন</a></li><li><a href="https://nafcaregroup.blogspot.com" target="_blank">ব্লগ</a></li><li><a href="https://nafcare.github.io/app/">অ্যাপ ডাউনলোড</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© ২০২৪ NAF Care Group Ltd. সকল স্বত্ব সংরক্ষিত।</p><div class="halal-badge">☪️ শরিয়াহ কমপ্লায়েন্ট</div></div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
