@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>সদস্যবৃন্দ — Naf Care Group | নাফ কেয়ার গ্রুপ</title>
 
-  <link rel="canonical" href="https://nafcaregroup.dev.cv/members/" />
+  <link rel="canonical" href="https://nafcare.github.io/members/" />
   <meta name="description" content="নাফ কেয়ার গ্রুপের প্রতিষ্ঠাতা ও সক্রিয় সদস্যদের তালিকা। Naf Care Group-এর সদস্য, দল, সদস্যপদ ও প্রতিষ্ঠাতা সদস্যদের সম্পর্কে তথ্য দেখুন।" />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Naf Care Group" />
@@ -15,17 +15,17 @@
   <meta property="og:site_name" content="Naf Care Group | নাফ কেয়ার গ্রুপ" />
   <meta property="og:title" content="সদস্যবৃন্দ — Naf Care Group | নাফ কেয়ার গ্রুপ" />
   <meta property="og:description" content="নাফ কেয়ার গ্রুপের প্রতিষ্ঠাতা ও সক্রিয় সদস্যদের তালিকা। Naf Care Group-এর সদস্য, দল, সদস্যপদ ও প্রতিষ্ঠাতা সদস্যদের সম্পর্কে তথ্য দেখুন।" />
-  <meta property="og:image" content="https://nafcaregroup.dev.cv/og-banner.png" />
+  <meta property="og:image" content="https://nafcare.github.io/og-banner.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:url" content="https://nafcaregroup.dev.cv/members/" />
+  <meta property="og:url" content="https://nafcare.github.io/members/" />
   <meta property="og:locale" content="bn_BD" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="সদস্যবৃন্দ — Naf Care Group | নাফ কেয়ার গ্রুপ" />
   <meta name="twitter:description" content="নাফ কেয়ার গ্রুপের প্রতিষ্ঠাতা ও সক্রিয় সদস্যদের তালিকা। Naf Care Group-এর সদস্য, দল, সদস্যপদ ও প্রতিষ্ঠাতা সদস্যদের সম্পর্কে তথ্য দেখুন।" />
-  <meta name="twitter:image" content="https://nafcaregroup.dev.cv/og-banner.png" />
+  <meta name="twitter:image" content="https://nafcare.github.io/og-banner.png" />
   
   <link rel="stylesheet" href="../css/style.css" />
   <link rel="icon" type="image/png" href="https://nafcare.github.io/nafcare.png" />
@@ -60,7 +60,7 @@
   <div class="breadcrumb"><a href="../">হোম</a> <span>/</span> সদস্যবৃন্দ</div>
   <div class="page-badge">🤝 NAF Care Group-এর সদস্যবৃন্দ</div>
   <h1>সদস্যবৃন্দ — নাফ কেয়ার গ্রুপ</h1>
-  <p>Naf Care Group-এর ১০ জন প্রতিষ্ঠাতা সদস্যের তালিকা, সদস্য পরিচিতি ও সদস্যপদ সম্পর্কিত তথ্য।</p>
+  <p>Naf Care Group-এর প্রতিষ্ঠাতা সদস্যদের পরিচিতি দেখুন। প্রতিটি সদস্যের প্রোফাইলে তার ভূমিকা, এলাকা ও যোগাযোগের তথ্য পাবেন।</p>
 </div>
 
 <section class="bg-cream">
@@ -212,6 +212,45 @@
       .mc-g8 { --mc-grad: linear-gradient(160deg, #2e2a1a, #1a2e3d); }
       .mc-g9 { --mc-grad: linear-gradient(160deg, #2a1a3d, #1a3a2e); }
       .mc-g10 { --mc-grad: linear-gradient(160deg, #1a2a2e, #3d2a1a); }
+
+      .members-grid {
+        grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+        gap: 1.5rem;
+      }
+      .member-card {
+        background: var(--white);
+        border: 1px solid rgba(201,168,76,0.2);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        min-height: 390px;
+      }
+      .member-card:hover {
+        box-shadow: var(--shadow-gold);
+        border-color: rgba(201,168,76,0.55);
+      }
+      .mc-serial { color: var(--dark); }
+      .mc-photo-wrap {
+        height: 245px;
+        background: linear-gradient(145deg, var(--green), var(--dark));
+      }
+      .mc-photo-wrap::after { display: none; }
+      .mc-photo-wrap img { object-position: center 25%; }
+      .mc-photo-wrap img[hidden] { display: none; }
+      .mc-info { background: var(--white); padding: 1rem 1.1rem 1.1rem; }
+      .mc-name { color: var(--dark); font-size: 1.05rem; }
+      .mc-role { color: var(--green-mid); font-weight: 700; }
+      .mc-location { color: var(--text-light); }
+      .mc-status {
+        color: var(--green-mid);
+        background: rgba(64,145,108,0.12);
+      }
+      .mc-call-btn {
+        background: linear-gradient(135deg, var(--green), var(--green-mid));
+        color: var(--white) !important;
+        border-radius: 50px;
+        padding: .55rem 1rem;
+      }
+      .mc-call-btn:hover { opacity: 1; background: var(--gold-dark); }
     </style>
 
     <div class="members-grid">
@@ -220,14 +259,14 @@
       <div class="member-card mc-g1 fade-in">
         <span class="mc-serial">NAF-001</span>
         <div class="mc-photo-wrap">
-          <img src="https://i.ibb.co.com/yF5h3Kx8/tareq.png" alt="তারেক আজিজ — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" />
+          <img src="https://i.ibb.co.com/yF5h3Kx8/tareq.png" alt="তারেক আজিজ — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" onerror="this.hidden = true;" />
         </div>
         <div class="mc-info">
           <p class="mc-name">তারেক আজিজ</p>
           <p class="mc-role">প্রতিষ্ঠাতা সদস্য</p>
           <p class="mc-location">📍 উত্তর শিলখালি (৩ নং ওয়ার্ড)</p>
           <span class="mc-status">● সক্রিয়</span>
-          <a class="mc-call-btn" href="tel:01881305536">📞 কল করুন</a>
+          <a class="mc-call-btn" href="tareq-aziz/">প্রোফাইল দেখুন <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -235,14 +274,14 @@
       <div class="member-card mc-g2 fade-in">
         <span class="mc-serial">NAF-002</span>
         <div class="mc-photo-wrap">
-          <img src="https://i.ibb.co.com/zhtRmqGW/jasim.png" alt="জসিম উদ্দিন — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" />
+          <img src="https://i.ibb.co.com/zhtRmqGW/jasim.png" alt="জসিম উদ্দিন — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" onerror="this.hidden = true;" />
         </div>
         <div class="mc-info">
           <p class="mc-name">জসিম উদ্দিন</p>
           <p class="mc-role">প্রতিষ্ঠাতা সদস্য</p>
           <p class="mc-location">📍 উত্তর শিলখালি (৩ নং ওয়ার্ড)</p>
           <span class="mc-status">● সক্রিয়</span>
-          <a class="mc-call-btn" href="tel:01860440742">📞 কল করুন</a>
+          <a class="mc-call-btn" href="jasim-uddin/">প্রোফাইল দেখুন <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -250,14 +289,14 @@
       <div class="member-card mc-g3 fade-in">
         <span class="mc-serial">NAF-003</span>
         <div class="mc-photo-wrap">
-          <img src="https://i.ibb.co.com/fYNW91SD/ishaq.png" alt="ইসহাক সাঈদ — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" />
+          <img src="https://i.ibb.co.com/fYNW91SD/ishaq.png" alt="ইসহাক সাঈদ — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" onerror="this.hidden = true;" />
         </div>
         <div class="mc-info">
           <p class="mc-name">ইসহাক সাঈদ</p>
           <p class="mc-role">প্রতিষ্ঠাতা সদস্য</p>
           <p class="mc-location">📍 বাইন্যাপাড়া (৫ নং ওয়ার্ড)</p>
           <span class="mc-status">● সক্রিয়</span>
-          <a class="mc-call-btn" href="tel:01883365053">📞 কল করুন</a>
+          <a class="mc-call-btn" href="ishaq-saeed/">প্রোফাইল দেখুন <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -265,14 +304,14 @@
       <div class="member-card mc-g4 fade-in">
         <span class="mc-serial">NAF-004</span>
         <div class="mc-photo-wrap">
-          <img src="https://i.ibb.co.com/zWgGNv1P/ansar.png" alt="নূরুল আনছার — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" />
+          <img src="https://i.ibb.co.com/zWgGNv1P/ansar.png" alt="নূরুল আনছার — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" onerror="this.hidden = true;" />
         </div>
         <div class="mc-info">
           <p class="mc-name">নূরুল আনছার</p>
           <p class="mc-role">প্রতিষ্ঠাতা সদস্য</p>
           <p class="mc-location">📍 বাইন্যাপাড়া (৫ নং ওয়ার্ড)</p>
           <span class="mc-status">● সক্রিয়</span>
-          <a class="mc-call-btn" href="tel:01610968582">📞 কল করুন</a>
+          <a class="mc-call-btn" href="nurul-ansar/">প্রোফাইল দেখুন <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -280,14 +319,14 @@
       <div class="member-card mc-g5 fade-in">
         <span class="mc-serial">NAF-005</span>
         <div class="mc-photo-wrap">
-          <img src="https://i.ibb.co.com/tPXj7MKy/shifat.png" alt="সিফাত হোসাইন — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" />
+          <img src="https://i.ibb.co.com/tPXj7MKy/shifat.png" alt="সিফাত হোসাইন — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" onerror="this.hidden = true;" />
         </div>
         <div class="mc-info">
           <p class="mc-name">সিফাত হোসাইন</p>
           <p class="mc-role">প্রতিষ্ঠাতা সদস্য</p>
           <p class="mc-location">📍 বাইন্যাপাড়া (৫ নং ওয়ার্ড)</p>
           <span class="mc-status">● সক্রিয়</span>
-          <a class="mc-call-btn" href="tel:01887023900">📞 কল করুন</a>
+          <a class="mc-call-btn" href="shifat-hossain/">প্রোফাইল দেখুন <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -295,14 +334,14 @@
       <div class="member-card mc-g6 fade-in">
         <span class="mc-serial">NAF-006</span>
         <div class="mc-photo-wrap">
-          <img src="https://i.ibb.co.com/zTMBW7Hv/shahkalam.png" alt="শাহ কামাল শাফি — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" />
+          <img src="https://i.ibb.co.com/zTMBW7Hv/shahkalam.png" alt="শাহ কামাল শাফি — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" onerror="this.hidden = true;" />
         </div>
         <div class="mc-info">
           <p class="mc-name">শাহ কামাল শাফি</p>
           <p class="mc-role">প্রতিষ্ঠাতা সদস্য</p>
           <p class="mc-location">📍 হাজমপাড়া (৬ নং ওয়ার্ড)</p>
           <span class="mc-status">● সক্রিয়</span>
-          <a class="mc-call-btn" href="tel:01319032796">📞 কল করুন</a>
+          <a class="mc-call-btn" href="shah-kamal-shafi/">প্রোফাইল দেখুন <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -310,14 +349,14 @@
       <div class="member-card mc-g7 fade-in">
         <span class="mc-serial">NAF-007</span>
         <div class="mc-photo-wrap">
-          <img src="https://i.ibb.co.com/j9WXZPM4/kafayat.png" alt="মোঃ কেফায়েত উল্লাহ — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" />
+          <img src="https://i.ibb.co.com/j9WXZPM4/kafayat.png" alt="মোঃ কেফায়েত উল্লাহ — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" onerror="this.hidden = true;" />
         </div>
         <div class="mc-info">
           <p class="mc-name">মোঃ কেফায়েত উল্লাহ</p>
           <p class="mc-role">প্রতিষ্ঠাতা সদস্য</p>
           <p class="mc-location">📍 উত্তর শিলখালি (৩ নং ওয়ার্ড)</p>
           <span class="mc-status">● সক্রিয়</span>
-          <a class="mc-call-btn" href="tel:01829698883">📞 কল করুন</a>
+          <a class="mc-call-btn" href="kefayet-ullah/">প্রোফাইল দেখুন <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -325,14 +364,14 @@
       <div class="member-card mc-g8 fade-in">
         <span class="mc-serial">NAF-008</span>
         <div class="mc-photo-wrap">
-          <img src="https://i.ibb.co.com/mVRmZX2N/abdullah.png" alt="আব্দুল্লাহ আল মামুন — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" />
+          <img src="https://i.ibb.co.com/mVRmZX2N/abdullah.png" alt="আব্দুল্লাহ আল মামুন — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" onerror="this.hidden = true;" />
         </div>
         <div class="mc-info">
           <p class="mc-name">আব্দুল্লাহ আল মামুন</p>
           <p class="mc-role">প্রতিষ্ঠাতা সদস্য</p>
           <p class="mc-location">📍 উত্তর শিলখালি (৩ নং ওয়ার্ড)</p>
           <span class="mc-status">● সক্রিয়</span>
-          <a class="mc-call-btn" href="tel:01568491474">📞 কল করুন</a>
+          <a class="mc-call-btn" href="abdullah-al-mamun/">প্রোফাইল দেখুন <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -340,14 +379,14 @@
       <div class="member-card mc-g9 fade-in">
         <span class="mc-serial">NAF-009</span>
         <div class="mc-photo-wrap">
-          <img src="https://i.ibb.co.com/VYy9WrsL/kafil.png" alt="কফিল উদ্দিন — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" />
+          <img src="https://i.ibb.co.com/VYy9WrsL/kafil.png" alt="কফিল উদ্দিন — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" onerror="this.hidden = true;" />
         </div>
         <div class="mc-info">
           <p class="mc-name">কফিল উদ্দিন</p>
           <p class="mc-role">প্রতিষ্ঠাতা সদস্য</p>
           <p class="mc-location">📍 পুরানপাড়া (২ নং ওয়ার্ড)</p>
           <span class="mc-status">● সক্রিয়</span>
-          <a class="mc-call-btn" href="tel:01828670157">📞 কল করুন</a>
+          <a class="mc-call-btn" href="kafil-uddin/">প্রোফাইল দেখুন <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -355,14 +394,14 @@
       <div class="member-card mc-g10 fade-in">
         <span class="mc-serial">NAF-010</span>
         <div class="mc-photo-wrap">
-          <img src="https://i.ibb.co.com/TDv3SLqC/mizan.png" alt="মিজানুর রহমান — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" />
+          <img src="https://i.ibb.co.com/TDv3SLqC/mizan.png" alt="মিজানুর রহমান — NAF Care Group-এর প্রতিষ্ঠাতা সদস্য" onerror="this.hidden = true;" />
         </div>
         <div class="mc-info">
           <p class="mc-name">মিজানুর রহমান</p>
           <p class="mc-role">প্রতিষ্ঠাতা সদস্য</p>
           <p class="mc-location">📍 মিয়ার পাড়া (৫ নং ওয়ার্ড)</p>
           <span class="mc-status">● সক্রিয়</span>
-          <a class="mc-call-btn" href="tel:01877950142">📞 কল করুন</a>
+          <a class="mc-call-btn" href="mizanur-rahman/">প্রোফাইল দেখুন <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
